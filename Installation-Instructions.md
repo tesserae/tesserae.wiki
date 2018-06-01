@@ -1,11 +1,12 @@
 We are often contacted by users who want to work with texts that are not in the public domain, and therefore cannot be uploaded to the Tesserae website. Right now the best solution to this problem is to download Tesserae and run it locally on your own machine. This article is designed to function as a simple introduction to running Tesserae locally. Along the way I will explain a few of the fundamental principles of the Tesserae algorithm and the organization of code and data in the Tesserae package. This should also help any DH adventurers interested in adapting or changing our open-source code.
 
-<title>Obtaining the Code</title>
+Obtaining the Code
+------------------
 The first thing to do if you want to work with texts on your local machine is to get familiar with [the command line.](https://launchschool.com/books/command_line/read/introduction) Once you can navigate your way around the files on your computer, you're ready to [install Git.](https://linode.com/docs/development/version-control/how-to-install-git-and-clone-a-github-repository/) What Git does is coordinate new versions of the Tesserae code between multiple developers and users. So when I push some updates to the main Git repository, you can implement those changes on your copy with a single command, and if you don't like the changes you can 'rewind' to an earlier version of the code. There are a lot of complicated things you can do with Git, but most of them apply to developers who want to contribute to the code base (which you are more than welcome to do, as Tesserae is an open-source project). For our purposes today, you just need to clone the Tesserae repository onto your local machine.
 
 <code>
 git clone https://github.com/tesserae/tesserae.git
-<code>
+</code>
 
 At this point it's important to note that, although the coders on our project have made their best effort to make Tesserae platform-independent, it is much easier to install and run on a Unix-based operating system such as Mac OS X or Linux. Windows machines use different command line syntax, and Windows has a tendency to encode text files differently. These problems are not insurmountable but they represent a set of challenges that I am not going to cover in this post.
 
@@ -16,15 +17,15 @@ cd tesserae
 </code>
 
 
-<title>Setting Up Tesserae</title>
+Setting Up Tesserae
+-------------------
 Let's talk about the organization of the repository. For the purposes of a home-user, there are four important folders inside the main Tesserae directory. When working from the command line, these folders and the main directory are where all the work takes place. The four important folders are organized around four discrete tasks:
 
-<table>
-texts: organizing the corpus of texts that come with Tesserae 
-scripts: building an index of all the features in those texts to facilitate comparison
-data: storing the index of features in a 'chunked' and hierarchical way
-cgi-bin: comparing two or more texts according to various features and scoring the results
-</table>
+
+* texts: organizing the corpus of texts that come with Tesserae 
+* scripts: building an index of all the features in those texts to facilitate comparison
+* data: storing the index of features in a 'chunked' and hierarchical way
+* cgi-bin: comparing two or more texts according to various features and scoring the results
 
 Tesserae consists of dozens of individual programs which are dedicated to small tasks. These short programs are called 'scripts' and they are written in a couple of different programming languages; most of the scripts are written in Perl, including the configuration script. These scripts need to be able to find each other, so the first thing we need to do is generate a 'configuration' file which will list the locations of Tesserae's various moving parts on your individual machine.
 
@@ -76,88 +77,5 @@ Once all the relevant texts have been processed, you'll want to calculate the co
 
 <code>
 perl scripts/v3/corpus-stats.pl la grc --feature syn
-<code>
-
-<title>Structure of the Tesserae Index</title>
-For those interested in the internal workings of Tesserae, let's talk about the files created by our previous call to add_column.pl. For a given text, in the following example the Aeneid, a new folder is generated inside the directory "tesserae/data/v3/la/". This folder, "vergil.aeneid/" will contain the following files once add_column.pl is finished.
-
-vergil.aeneid.token
-vergil.aeneid.line
-vergil.aeneid.phrase
-vergil.aeneid.index_word
-vergil.aeneid.freq_stop_word
-vergil.aeneid.freq_score_word
-
-Tesserae compares two texts by creating an index for each feature. The most basic feature, which must be indexed before any others, is the exact word, and its index is labelled with the file designation 'index_word.' Tesserae indexes function the same way as the index of a textbook. A textbook's index lists important subjects along with all the locations in the book where those subjects are found. In the case of the exact word matching, the Tesserae index lists every distinct word in a given text, and under those headings it lists all of the locations where the word in question word can be found. In technical terms, the index is a Perl hash whose keys are word forms and whose values are arrays of line ID numbers. In practical terms, it's essentially a concordance for the text.
-
-For example the file 'vergil.aeneid.index_word' contains the following list of line ID numbers for the exact word 'animaeque':
-
-'animaeque' = [40965,79679,99983];
-
-A word about line ID numbers. Because page numbers don't make much sense in an electronic context, Tesserae and other digital search tools use the canonical location numbers to identify distinct places in the text. In the case of poetry these canonical locations refer to a single line, e.g. "Aeneid 1.13" for the thirteenth line of the first book of the Aeneid. But because some sentences in poetry span multiple lines, and because a single canonical location can contain multiple sentences (especially in prose), Tesserae also divides up a text into a series of phrases based on 'sense pauses' (the punctuation marks ;:.!?). The file with the '.line' designation is a table of internal line ID numbers for the text and the corresponding canonical location number, along with a list of the tokens which appear in that line. The same basic thing is true for '.phrase' files, except that in addition to a list of corresponding tokens, the phrase table includes a list of corresponding line numbers as well.
-
-A concrete example may help clarify. Internally, add_column.pl assigns a sequential ID number to every token, line, and phrase in the text you process. The files designated '.token,' '.line,' and '.phrase' record these assignments.
-
-The file '.token' is a Storable binary file which stores a Perl array. The indexes of this array are the token ID numbers assigned to each token in the text. The values of each position in the array are anonymous hashes which stoe information about that particular token. As an example, the first array address in vergil.aeneid.token looks like this:
-
-$VAR1 = {
-          'FORM' => 'arma',
-          'PHRASE_ID' => 0,
-          'LINE_ID' => 0,
-          'TYPE' => 'WORD',
-          'DISPLAY' => 'Arma'
-        };
-
-The 'LINE_ID' variable defines the array address in the 'vergil.aeneid.line' file which contains more complete information about this particular line. This file also consists of a Storable Perl array whose addresses consistitute ID numbers. The first address in this array looks like this:
-
-$VAR1 = {
-          'LOCUS' => '1.1',
-          'TOKEN_ID' => [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11,
-                          12,
-                          13,
-                          14
-                        ]
-        };
-
-The '.freq_stop_word' and '.freq_score_word' files are tab-separated tables which contain wordcounts for the given text. These files are used in generating stoplists and in scoring. When additional features like stems and synonyms are added through add_col_stem.pl, additional indexes and frequency files appear in this folder. Their format is identical to the format of the files described above.
-
-<title>Performing a Tesserae Search</title>
-
-There are two basic steps to executing a Tesserae search: 1) generating and scoring a comparison between texts, and 2) generating a readable file of results. These two functions are performed by separate scripts.
-
-The comparison is performed by the script 'read_table.pl' located in the '/cgi-bin' folder. It receives as options the names of the appropriate data folders for target and source texts (not the relative filepath; just the name of the folder itself), and the search parameters. An example looks like this:
-
-<code>
-perl cgi-bin/read_table.pl --target vergil.aeneid --source lucan.bellum_civile 
 </code>
-
-A  list of available options can be printed by adding the --help option. These options are the same as those listed on the 'advanced search' panel of the Tesserae website.
-
-The read_table.pl script creates a folder containing Storable binaries of the search records. By default, this folder is generate in the main /tesserae directory and is named 'tesresults.' In order to actually read the results, it is necessary to convert Storable files to a particular readable format with the script 'read_bin.pl' in the 'cgi-bin' folder. The name of the results folder is fed to read_bin.pl as an argument, and the file format of the results is fed in as an option. 
-
-For example:
-
-<code>
-perl cgi-bin/read_bin.pl tesresults --export csv > myresults.csv
-</code>
-
-The 'greater than' symbol ( > ) is used to send the results, normally printed directly to the terminal, into a text file of your choice.
-
-
-
-
-
-
 
