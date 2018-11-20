@@ -1,5 +1,8 @@
 * [Home](https://github.com/tesserae/tesserae/wiki)
-* Verision 3
+    * [Data Structures](https://github.com/tesserae/tesserae/wiki/Data-structures)
+    * [Installation Instructions](https://github.com/tesserae/tesserae/wiki/Installation-Instructions)
+    * [Searching from the command line](https://github.com/tesserae/tesserae/wiki/Searching-from-the-command-line)
+* Tesserae Verision 3
   * [About](https://github.com/tesserae/tesserae/wiki/About)
   + [Events](https://github.com/tesserae/tesserae/wiki/Events)
   + [People](https://github.com/tesserae/tesserae/wiki/People)
