@@ -6,6 +6,24 @@
   + [Research](https://github.com/tesserae/tesserae/wiki/Research)
  
   <details>
+  <summary>Project News/Research</summary>
+
+  + [How to Calculate the Relative Influence of an Author](https://github.com/tesserae/tesserae/wiki/How-to-Calculate-the-Relative-Influence-of-an-Author)
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+  + 
+
+  <details>
   <summary>Methodology Workshop</summary>
 
     + [Intertextualité et Humanités Numériques](https://github.com/tesserae/tesserae/wiki/Intertextualit%C3%A9-et-Humanit%C3%A9s-Num%C3%A9riques)
