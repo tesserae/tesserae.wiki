@@ -1,0 +1,3 @@
+_Posted on November 21, 2013 by ncoffee_
+
+Experimental work conducted by the Tesserae team using machine learning to improve allusion detection has been incorporated into the DH 101 course taught by Frederic Kaplan of the [Digital Humanities Laboratory](http://dhlab.epfl.ch/page-88051-en.html) of the University of Lausanne. The Tesserae DH 2013 abstract,  “[Modeling the Interpretation of Literary Allusion with Machine Learning Techniques](http://dh2013.unl.edu/abstracts/ab-177.html),”  was [discussed on the course blog](http://dh101.ch/tag/machine-learning/) as one of several approaches using machine learning to develop new humanities perspectives.
