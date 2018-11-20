@@ -23,8 +23,10 @@
       * [The Lepzig Open Fragmentary Texts Series (LOFTS)](https://github.com/tesserae/tesserae/wiki/The-Lepzig-Open-Fragmentary-Texts-Series-(LOFTS))
       * [The Tesserae Project](https://github.com/tesserae/tesserae/wiki/The-Tesserae-Project)
       * [Intertextual Methodology Workshop Introduction](https://github.com/tesserae/tesserae/wiki/Intertextual-Methodology-Workshop---Introduction)
-    *
-    *
-    *
-    *
-    *
+    * UNIGE Achilleid
+      * [Achilleid Course at the University of Geneva](https://github.com/tesserae/tesserae/wiki/Achilleid-Course-at-the-University-of-Geneva)
+      * [Résumé: première semaine](https://github.com/tesserae/tesserae/wiki/R%C3%A9sum%C3%A9:-premi%C3%A8re-semaine)
+      * [Achilléide, deuxième semaine](https://github.com/tesserae/tesserae/wiki/Achill%C3%A9ide,-deuxi%C3%A8me-semaine)
+      * [Stylométrie et genre, I](https://github.com/tesserae/tesserae/wiki/Stylom%C3%A9trie-et-genre,-I)
+      * [Tesserae: validation, rappel et précision, Ach. 1, 1 396](https://github.com/tesserae/tesserae/wiki/Tesserae:-validation,-rappel-et-pr%C3%A9cision,-Ach.-1,-1-396)
+      * [Stylométrie et genre, II](https://github.com/tesserae/tesserae/wiki/Stylom%C3%A9trie-et-genre,-II)
