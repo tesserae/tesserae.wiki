@@ -23,8 +23,9 @@ This work has been supported by a [Start-Up Grant](http://www.neh.gov/ODH/ODHUpd
 
 |     | PRESENTATIONS |
 | :--- | :--- |
-| 2018 | Scheirer, Walter. “Tesserae Information Service.” NEH Office of Digital Humanities Directors Meeting Lightning Round. February 9. [[video](https://www.youtube.com/watch?v=D8cAVWqQZR4&feature=youtu.be&t=2h6s), starting at 2-hour mark] |
-| 2017 | Coffee, Neil. “Roses and Lilies: What Digital Approaches Can Do for the Study of Intertextuality.” _Classical Philology goes digital. Working on textual phenomena of ancient texts_. Potsdam, Germany. February 16-17.” [abstract](http://ul.qucosa.de/api/qucosa%3A20944/attachment/ATT-0/) [slides](http://ul.qucosa.de/api/qucosa%3A20944/attachment/ATT-1/) |
+| 2018 | Coffee, Neil, Paolo Mastandrea, and Martina Venuti. "Tesserae Musivae: A Common Infrastructure for Digital Approaches to Classical Intertextuality." International Dissemination Workshop, Fondation Maison des Sciences de l'Homme. Paris, France. October 4. [Video](https://www.canal-u.tv/video/fmsh/tesserae_musivae_a_common_infrastructure_for_digital_approaches_to_classical_intertextuality.46049) | 
+| 2018 | Scheirer, Walter. “Tesserae Information Service.” NEH Office of Digital Humanities Directors Meeting Lightning Round. February 9. [[Video](https://www.youtube.com/watch?v=D8cAVWqQZR4&feature=youtu.be&t=2h6s), starting at 2-hour mark] |
+| 2017 | Coffee, Neil. “Roses and Lilies: What Digital Approaches Can Do for the Study of Intertextuality.” _Classical Philology goes digital. Working on textual phenomena of ancient texts_. Potsdam, Germany. February 16-17. [Abstract](http://ul.qucosa.de/api/qucosa%3A20944/attachment/ATT-0/) [Slides](http://ul.qucosa.de/api/qucosa%3A20944/attachment/ATT-1/) |
 | 2017 | Gawley, James, Elizabeth Hunter, Tessa Little, and Caitlin Diddams. “Vergil and Homer: a Digital Annotation of Knauer’s Intertextual Catalogue.” DiXit Workshop: “The Educational Impact of DSE.” Rome, Italy. January 24. |
 | 2017 | Gawley, James. “Intertext Mining with Tesserae.” Ancient MakerSpaces Workshop, SCS 2017. Toronto, Canada. January 7. |
 | 2016 | Diddams, Caitlin. “Comparative Bigram Frequencies of Latin Authors and the Classical Latin Corpus.” LAWDNY Digital Antiquity Research Workshop 2016 at ISAW. December 2. |
