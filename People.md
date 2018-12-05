@@ -1,6 +1,9 @@
 ### PRINCIPAL INVESTIGATORS
 [**Neil Coffee**](http://www.classics.buffalo.edu/people/faculty/neil_coffee/) is the chair of the Department of Classics, University at Buffalo.
 
+[**Walter J. Scheirer**](http://www.wjscheirer.com/)
+University of Notre Dame
+
 [**J.-P. Koenig**](http://wings.buffalo.edu/linguistics/people/faculty/koenig/koenig_sub.html) is the chair of the Department of Linguistics, University at Buffalo.
 
 ### COLLABORATORS
@@ -9,9 +12,6 @@ Ohio University
 
 [**Damien Nelis**](http://www.unige.ch/lettres/antic/latin/enseignants/DamienNELIS.html)
 Université de Genève
-
-[**Walter J. Scheirer**](http://www.wjscheirer.com/)
-University of Notre Dame
 
 ### ADVISORY BOARD
 [**David Bamman**](http://www.cs.cmu.edu/~dbamman/)
