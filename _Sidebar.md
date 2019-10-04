@@ -11,6 +11,7 @@
   <details>
   <summary>Project News/Research</summary>
 
+  + [Measuring Literary Influence at Scale with Tesserae’s Multitext Capability](https://github.com/tesserae/tesserae/wiki/Measuring-Literary-Influence-at-Scale-with-Tesserae%E2%80%99s-Multitext-Capability)
   + [New Publication on Intertextuality](https://github.com/tesserae/tesserae/wiki/New-Publication-on-Intertextuality)
   + [How to Calculate the Relative Influence of an Author](https://github.com/tesserae/tesserae/wiki/How-to-Calculate-the-Relative-Influence-of-an-Author)
   + [Late Antique Texts Available](https://github.com/tesserae/tesserae/wiki/Late-Antique-Texts-Available)
