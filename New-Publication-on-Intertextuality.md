@@ -1,0 +1,3 @@
+Walter Scheirer and Chris Forstall, Tesserae team members, have recently published a new text: Quantitative Intertextuality: Analyzing the Markers of Information Reuse.  The text covers a new method of studying intertextuality through the use of a diverse array of computational and quantitative tools.  For more information and to get the text follow this link:
+
+https://www.amazon.com/dp/B07V72C5YZ/ref=cm_sw_r_cp_api_i_P.bJDbFPW0SNV
