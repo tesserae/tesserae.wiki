@@ -10,7 +10,8 @@
  
   <details>
   <summary>Project News/Research</summary>
-  + [New Publication on Intertextuality] (https://github.com/tesserae/tesserae/wiki/New-Publication-on-Intertextuality)
+
+  + [New Publication on Intertextuality](https://github.com/tesserae/tesserae/wiki/New-Publication-on-Intertextuality)
   + [How to Calculate the Relative Influence of an Author](https://github.com/tesserae/tesserae/wiki/How-to-Calculate-the-Relative-Influence-of-an-Author)
   + [Late Antique Texts Available](https://github.com/tesserae/tesserae/wiki/Late-Antique-Texts-Available)
   + [Measuring the Distinctiveness of Phrases in Latin Epic](https://github.com/tesserae/tesserae/wiki/Measuring-the-Distinctiveness-of-Phrases-in-Latin-Epic)
