@@ -11,6 +11,7 @@
   <details>
   <summary>Project News/Research</summary>
 
+  + [Tesserae Text Date Project](https://github.com/tesserae/tesserae/wiki/Tesserae-Text-Date-Project)
   + [Intertextuality in Flavian Epic Poetry Contemporary Approaches](https://github.com/tesserae/tesserae/wiki/Intertextuality-in-Flavian-Epic-Poetry-Contemporary-Approaches)
   + [On the Feasibility of Automated Detection of Allusive Text Reuse](https://github.com/tesserae/tesserae/wiki/On-the-Feasibility-of-Automated-Detection-of-Allusive-Text-Reuse)
   + [Measuring Literary Influence at Scale with Tesserae’s Multitext Capability](https://github.com/tesserae/tesserae/wiki/Measuring-Literary-Influence-at-Scale-with-Tesserae%E2%80%99s-Multitext-Capability)
