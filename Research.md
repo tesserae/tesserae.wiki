@@ -4,7 +4,7 @@ This work has been supported by a [Start-Up Grant](http://www.neh.gov/ODH/ODHUpd
 
 |    | PUBLICATIONS |
 | :--- | :--- |
-| Forthcoming | Coffee, N. “An Agenda for the Study of Intertextuality.” _Transactions of the American Philological Association_ 148.1. |
+| 2018 | Coffee, N. “An Agenda for the Study of Intertextuality.” _Transactions of the American Philological Association_ 148.1. Pp. 205-223. DOI: [https://doi.org/10.1353/apa.2018.0008](https://doi.org/10.1353/apa.2018.0008)|
 | 2017 | Coffee, N., C. Forstall, and J. Gawley. “The Tesserae Project: Detecting Intertextuality of Meaning and Sound.” In Mastandrea, P. Ed., _Strumenti digitali e collaborativi per le Scienze dell’Antichità. Antichistica_ 14, Filolologia e letteratura 3. Edizioni Ca’Foscari.  Pp. 189-92. DOI: 10.14277/6969-182-9/ANT-14-14. [Paper](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2018/06/Detecting-Intertextuality-of-Meaning-and-Sound-Final-published-version.pdf) [Online version](http://doi.org/10.14277/6969-182-9/ANT-14-14) |
 | 2017 | Diddams, A. C. and J. Gawley. “Measuring the Presence of Roman Rhetoric: An Intertextual Analysis of Augustine’s De Doctrina Christiana IV.” _Mouseion_. Volume 14, Number 3, 2017, LVIII-Series III pp. 391-408. |
 | 2016 | Coffee, N. and C. Forstall. “Claudian’s Engagement with Lucan in his Historical and Mythological Hexameters” in _Lucan and Claudian: Context and Intertext_, eds. V. Berlincourt, L. Galli-Milic, D. Nelis. Winter Verlag. Pp. 255-84. [BMCR Review](http://www.bmcreview.org/2017/03/20170321.html) |
