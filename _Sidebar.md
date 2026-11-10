@@ -11,6 +11,11 @@
   <details>
   <summary>Project News/Research</summary>
 
+  + [Collected Benchmark Sets (Updated)](https://github.com/tesserae/tesserae/wiki/Collected-Benchmark-Sets-(Updated))
+  + [Parsing Tokens in Version 5 for English](https://github.com/tesserae/tesserae/wiki/Parsing-Tokens-in-Version-5-for-English)
+  + [Tesserae Version 5 Local Installation Instructions](https://github.com/tesserae/tesserae/wiki/Tesserae-Version-5-Local-Installation-Instructions)
+  + [Sound Features in Tesserae Version 5](https://github.com/tesserae/tesserae/wiki/Sound-Features-in-Tesserae-Version-5)
+  + [Estimating the Size of the Corpus](https://github.com/tesserae/tesserae/wiki/Estimating-the-Size-of-the-Corpus)
   + [Tesserae Text Date Project](https://github.com/tesserae/tesserae/wiki/Tesserae-Text-Date-Project)
   + [Intertextuality in Flavian Epic Poetry Contemporary Approaches](https://github.com/tesserae/tesserae/wiki/Intertextuality-in-Flavian-Epic-Poetry-Contemporary-Approaches)
   + [On the Feasibility of Automated Detection of Allusive Text Reuse](https://github.com/tesserae/tesserae/wiki/On-the-Feasibility-of-Automated-Detection-of-Allusive-Text-Reuse)
