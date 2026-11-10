@@ -1,6 +1,6 @@
 _Posted on January 13, 2014 by ncoffee_
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2014/01/DCA-APA-AIA-2014.jpg)
+![](images/2014/01/DCA-APA-AIA-2014.jpg)
 > Participants in the 2014 DCA APA / AIA Panel “Getting Started with Digital Classics.” From left to right: Monica Berti, Neil Bernstein, Adam Rabinowitz, Neil Coffee, Diane Cline, Hugh Cayless (partially obscured), Gregory Crane, and Francesco Mambrini. Also presenting were Ryan Baumann and Joshua Sosin.
 
 The first APA / AIA session hosted by the Digital Classics Association was held at the meetings in Chicago on January 3, 2014. The topic was “Getting Started with Digital Classics.” The presentations highlighted some very interesting projects and offered perspectives on the future of digital classics research. Tesserae collaborator Neil Bernstein gave a terrific talk on his work with Kyle Gervais and Wei Lin using Tesserae to compare rates of overall intertextuality across the Latin corpus. There was a lot of good energy at the session, which continued into an informal DCA reception the following day.

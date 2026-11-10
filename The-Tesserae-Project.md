@@ -7,7 +7,7 @@ Tesserae has also been shown to be able to add a third to the total number of re
 
 The Tesserae scoring system succeeds overall in arranging returned parallels in order of interpretive significance. Parallels ranked highest for significance by human interpreters also ranked highest in automatic scoring, as illustrated in the following chart.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2014/01/tess-graph.jpg)
+![](images/2014/01/tess-graph.jpg)
 
 ### _Multi-text Search_
 

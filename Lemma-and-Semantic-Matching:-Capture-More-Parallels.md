@@ -6,7 +6,7 @@ Previous posts have discussed the method of generating metonym (synonym, antonym
 
 In a repeat of the benchmark test above, the new ‘synonym + lemma’ feature retrieved commentator parallels at a rate of 68% (other search settings remained the same).
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/09/Feature_Comparison1.jpg)
+![](images/2015/09/Feature_Comparison1.jpg)
 
 [View a version 3.1 synonym + lemma benchmark test.](http://tesserae.caset.buffalo.edu/cgi-bin/check-recall.pl?session=100000c9;cache=rec)
 

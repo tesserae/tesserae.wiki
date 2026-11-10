@@ -6,7 +6,7 @@ Tesserae is in the process of incorporating PMI data as an option for scoring se
 
 Many studies from the 1990’s on have shown the efficacy of analyzing word co-occurrence patterns in English. In 2000, Rydberg-Cox adapted existing methods for ancient Greek as a basis for philological research. PMI values represent a ratio of “actual” versus “expected” frequency with which two words appear near each.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2017/03/eq.png)
+![](images/2017/03/eq.png)
 
 The actual frequency of a bigram is a measurement of the frequency with which a combination of words x and y occurs. The expected bigram frequency is a measurement of the frequency with which words x and y _might_ have occurred as a bigram based on the frequencies of its constituent unigrams. This represents the bigram frequencies we would see if the distribution of each word were independent of the distribution of the other. In reality, contextual and syntactic relationships change the likelihood that word y will follow word x, and so the actual and expected frequency values diverge. Finally, because PMI overemphasizes low-frequency collocations, it is standard practice to cut off extremely rare words and to log and normalize the results.
 
@@ -16,11 +16,11 @@ Consider the following example of a high PMI value from Vergil’s Aeneid 12.338
 
 The following graph shows the PMI values for Vergilian bigrams that also exist in the epic corpus. Most of the PMIs are positive, indicating strong associations between words. The data with the highest PMI values represents the strongest word associations in Vergil.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2017/03/vergil_pmi_shared_bigrams.png)
+![](images/2017/03/vergil_pmi_shared_bigrams.png)
 
 The next graph shows the PMI values for bigrams in the epic corpus that also exist in Vergil. Here, the PMIs are mostly negative. This indicates that in epic as a whole, word association is more flexible than in Vergil alone.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2017/03/epic_pmi_shared_bigrams.png)
+![](images/2017/03/epic_pmi_shared_bigrams.png)
 
 These graphs indicate that Vergil’s word associations as different from those in the epic corpus generally. For example, Vergil’s normalized PMI for _aequore~toto_ is about 0.5, occurring 6 times. In the rest of Latin epic, _aequore~toto_ appears 9 times and has a normalized PMI of 0.03. The difference is that in Vergil, _aequore_ expects _toto_, whereas is in epic generally, _aequore_ does not prime the reader to expect _toto_.
 

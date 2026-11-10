@@ -50,14 +50,14 @@ Chaque texte, donc, peut se définir comme un vecteur de fréquences ou comme un
 Dans ce petit exemple on voit que, en ce qui concerne ces deux mots, l’_Achilléide_ est beaucoup plus proche de l’épopée de Virgile que des élégies d’Ovide. | In this toy example, we can see that, at least as far as these two words are concerned, the _Achilleid_ is a lot closer to Virgil’s epic than it is to Ovid’s elegies.
 :--- | :---
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/07/amor-arma.png)
+![](images/2015/07/amor-arma.png)
 
 ### Visualiser le corpus
 
 Ensuite, nous pouvons considérer l’intégralité des coordonnées; une méthode qui s’appelle «principal components analysis» (PCA) nous aide à visualiser les textes en plus de 2 dimensions. PCA transforme systématiquement les données pour que la plus grande variance entre les points se situe dans la première coordonnée (PC1), la seconde plus grandes dans la deuxième (PC2), et cetera. | Finally, we can consider the full set of coordinates; a technique called principal components analysis, or PCA, will help us to visualise the texts in more than two dimensions. PCA performs a systematic transformation on the data so that the greatest variance among the points occurs in the first dimension (PC1), the second greatest variance in the second (PC2), and so on.
 :--- | :--- 
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/05/pca-corpus-wholetexts.png)
+![](images/2015/05/pca-corpus-wholetexts.png)
 
 Voici, donc, les textes de notre corpus disposés sur PC1 et PC2: ces coordonnées ont été calculées d’après la totalité des fréquences (21,000). D’une part, nous constatons que sur l’abscisse (PC1) les épopées de Virgile et de Stace se regroupent du même coté du graphique, alors que les élégies se placent de l’autre; il est également intéressant de remarquer que l’épopée d’Ovide se trouve exactement entre les deux. D’autre part, l’ordonnée (PC2) montre une grande variété stylistique chez Ovide, contrairement à ce que l’on constate pour les autres auteurs épiques, même s’il ne faut pas perdre de vue que le grand nombre de textes ovidiens peut biaiser l’analyse PCA et maximiser les différences entre les textes. Comme dans l’exemple précédent, l’_Achilléide_ se trouve très proche des autres épopées. | Here, then, are the texts of our corpus, shown according to PC1 and PC2, which are derived, to a greater or lesser degree, from the full set of 21,000 word frequencies. In the horizontal dimension, we see Virgil and Statius clustered at one side of the graph and Ovid’s elegies at the other; interestingly, Ovid’s sole epic poem is found right in the middle of these otherwise distinct groups. In the vertical dimension, on the other hand, we find that Ovid’s works display a stylistic diversity that we don’t see among the other texts. As we cautioned above, though, it’s important to consider that the large number of works by Ovid here could bias the PCA towards maximising their differences. Again, as in the earlier, toy example, the _Achilleid_ groups closely with the other epics.
 :--- | :--- 

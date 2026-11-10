@@ -2,9 +2,9 @@ _Posted on December 3, 2012 by Chris Forstall_
 
 This year’s [Chicago Colloquium on Computer Science and Digital Humanities](http://chicagocolloquium.org/) was hosted by the University of Chicago, November 17–19.  Tesserae researchers presented two posters:
 
-James Gawley, Christopher Forstall and Neil Coffee, “[Evaluating the literary significance of text re-use in Latin poetry](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2012/12/gawley.et_al.dhcs2012.pdf),” which showcased Tesserae’s scoring system; and,
+James Gawley, Christopher Forstall and Neil Coffee, “[Evaluating the literary significance of text re-use in Latin poetry](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2012/12/gawley.et_al.dhcs2012.pdf),” which showcased Tesserae’s scoring system; and,
 
-Christopher Forstall and Walter Scheirer, “[Revealing hidden patterns in the meter of Homer’s Iliad](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2012/12/forstall-scheirer.dhcs2012.pdf),” which presented results from Chris and Walter’s work on sound in Greek poetry.
+Christopher Forstall and Walter Scheirer, “[Revealing hidden patterns in the meter of Homer’s Iliad](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2012/12/forstall-scheirer.dhcs2012.pdf),” which presented results from Chris and Walter’s work on sound in Greek poetry.
 
 While all the presentations were excellent, particularly interesting from our point of view were a number of papers which took a network view of intertextual relationships.
 

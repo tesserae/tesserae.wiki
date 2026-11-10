@@ -10,7 +10,7 @@ One example of event structure is that of semantic frames, which originated in a
 
 
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2014/02/parallelFrames.jpg)
+![](images/2014/02/parallelFrames.jpg)
 
 > Parallel frame semantic representation of the same commercial transaction in English and German.
 
@@ -20,7 +20,7 @@ Representations of event structure naturally position an action — a predicate 
 
 
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2014/02/haggard.png)
+![](images/2014/02/haggard.png)
 
 > H. Rider Haggard’s King Solomon’s Mines.
 

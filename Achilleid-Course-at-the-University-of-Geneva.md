@@ -32,7 +32,7 @@ On trouvera [ici](http://tesserae.caset.buffalo.edu/blog/category/achilleid), su
 
 
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/03/Screen-Shot-2015-03-16-at-10.42.05.png)
+![](images/2015/03/Screen-Shot-2015-03-16-at-10.42.05.png)
 ### English
 
 We’re excited to announce that we will be using Tesserae as part of a [new graduate seminar](http://www.unige.ch/lettres/fr/faculte/structures/digital-humanities/enseignement/) on Statius’ _Achilleid _at the University of Geneva this semester, titled, “Travestissement et transgénéricité: l’_Achilléide_ de Stace,” and taught by Lavinia Galli Milić. The course examines, among other things, the role played by intertextuality as the text navigates and at times transgresses the boundaries of genre.

@@ -6,11 +6,11 @@ An updated collection of all our benchmark data (click to download):
 
 **Apollonius’ Argonautica vs. Homer’s Iliad and Odyssey**
 
-[Hunter – Apollonius](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Hunter-Apollonius1.xlsx): Richard Hunter’s commentary. Partially complete. Hand ranked.
+[Hunter – Apollonius](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Hunter-Apollonius1.xlsx): Richard Hunter’s commentary. Partially complete. Hand ranked.
 
 **Apollonius’ Argonautica 3 vs. Homer’s Iliad and Odyssey.**
 
-[aprhodemily](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aprhodemily1.xlsx):  Complete. Unranked.
+[aprhodemily](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aprhodemily1.xlsx):  Complete. Unranked.
 
  
 
@@ -18,23 +18,23 @@ An updated collection of all our benchmark data (click to download):
 
 Vergils’ Aeneid vs. Homer’s Iliad**
 
-[Knauer – Iliad](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Knauer-Iliad1.xlsx): Knauer’s commentary. Complete. Hand ranked.
+[Knauer – Iliad](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Knauer-Iliad1.xlsx): Knauer’s commentary. Complete. Hand ranked.
 
-[aeneid1-iliad_include_uni_blank](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aeneid1-iliad_include_uni_blank1.txt) Raw.
+[aeneid1-iliad_include_uni_blank](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aeneid1-iliad_include_uni_blank1.txt) Raw.
 
-[aeneid1-iliad](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aeneid1-iliad1.txt) Raw.
+[aeneid1-iliad](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/aeneid1-iliad1.txt) Raw.
 
 **Vergil’s Aeneid vs. Homer’s Odyssey**
 
-[Knauer – Odyssey](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Knauer-Odyssey1.xlsx): Knauer’s commentary. Complete. Unranked.
+[Knauer – Odyssey](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Knauer-Odyssey1.xlsx): Knauer’s commentary. Complete. Unranked.
 
 **Vergil’s Aeneid vs. Apollonius’s Argonautica**
 
-[Vergil-Apollonius_Rhodius](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Vergil-Apollonius_Rhodius1.pdf): Raw. Unranked.
+[Vergil-Apollonius_Rhodius](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Vergil-Apollonius_Rhodius1.pdf): Raw. Unranked.
 
 **Vergil’s Georgics vs. Homer’s Iliad and Odyssey**
 
-[Georgiques](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Georgiques.xlsx): Partially complete. Partially ranked.
+[Georgiques](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Georgiques.xlsx): Partially complete. Partially ranked.
 
  
 
@@ -42,23 +42,23 @@ Vergils’ Aeneid vs. Homer’s Iliad**
 
 **Lucan’s Bellum Civile 1 vs. Vergil’s Aeneid**
 
-[Lucan-Vergil](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Lucan-Vergil1.xlsx): Complete. Hand ranked.
+[Lucan-Vergil](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Lucan-Vergil1.xlsx): Complete. Hand ranked.
 
 [slj.txt](https://drive.google.com/file/d/0B1HVNhc_pPi_S0RZbDR3UE1RRDQ/view?usp=sharing) Complete Tesserae results. Scored. Raw.
 
-[bench3](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/bench31.csv) Complete Tesserae results. Scored.
+[bench3](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/bench31.csv) Complete Tesserae results. Scored.
 
-[bench4](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/bench41.txt) Complete Tesserae results. Scored.
+[bench4](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/bench41.txt) Complete Tesserae results. Scored.
 
-[Tesserae-2010-Benchmark](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Tesserae-2010-Benchmark1.xlsx) Complete Tesserae results. Scored. Formatted and organized with matchwords in red.
+[Tesserae-2010-Benchmark](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Tesserae-2010-Benchmark1.xlsx) Complete Tesserae results. Scored. Formatted and organized with matchwords in red.
 
 [Tesserae-2012-Benchmark](https://drive.google.com/file/d/0B1HVNhc_pPi_bTVfV09wS0x6NjQ/view?usp=sharing) Complete Tesserae results. Scored. Includes statistical calculations.
 
-[all_lucan](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/all_lucan1.txt) Lucan’s Bellum Civile 2-10 vs. Vergil’s Aeneid. Raw.
+[all_lucan](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/all_lucan1.txt) Lucan’s Bellum Civile 2-10 vs. Vergil’s Aeneid. Raw.
 
 **Statius’ Achilleid vs. Various Authors**
 
-[Achilleid](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Achilleid1.xlsx): includes Vergil’s Aeneid, Ovid’s Metamorphosis, Heoides, and Amores, and Statius’s Thebiad. Complete. Unranked.
+[Achilleid](https://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2015/10/Achilleid1.xlsx): includes Vergil’s Aeneid, Ovid’s Metamorphosis, Heoides, and Amores, and Statius’s Thebiad. Complete. Unranked.
 
  
 

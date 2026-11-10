@@ -22,6 +22,6 @@ Our normalization method in brief (the following is excerpted from a pre-print c
 
 _The number of results of two searches cannot be meaningfully compared until we consider how many results each search could have produced. The number of search results depends on two factors: the level of engagement between the authors and the length of the texts being compared. Longer texts create more sentence-by-sentence comparisons. There are more opportunities for unique intertexts to occur. The number which can be meaningfully compared is not the number of unique results of a Tesserae search, but the ratio of the results found to the results that could have been found. We normalize the number of results according to the following formula:_
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2017/08/Screen-Shot-2017-08-03-at-3.12.38-PM.png)
+![](images/2017/08/Screen-Shot-2017-08-03-at-3.12.38-PM.png)
 
 _We define the rate of intertextuality as the number of connected phrases per pair of phrases considered. This is derived by dividing the absolute value of the set of results by the absolute value of the cross-product of the sets of sentences in source and target texts. This cross-multiplication is necessary because Tesserae compares every sentence in a source text to all of the sentences in a target text.6 Therefore the number of possible results in a comparison of any source and target is the product of the number of sentences in the source and the number of sentences in the target._

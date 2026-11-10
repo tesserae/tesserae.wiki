@@ -50,20 +50,20 @@ SIM gives the similarity score for each pair; RANKA gives the rank position of t
 
 Given that all the word pairs extracted from the synsets are supposed to be synonyms, and that similarity is supposed to be a measure of synonymy, we might hope that most of the pairs will have high SIM scores.  This didn’t turn out to be the case: while a significant number scored 1, the majority of the pairs scored 0; among the rest, there seemed to be preference for low scores over high.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/04/sim.png)
+![](images/2013/04/sim.png)
 
 **RANK POSITION AND SYNONYMY**
 
 On the other hand, rank position did better.  I added together RANKA and RANKB to flatten out weird asymmetries for now, and found that a large majority of word pairs had high ranks:
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/04/rank.png)
+![](images/2013/04/rank.png)
 
 It seems safe to say we’re not interested in results that ranked 50,000th in an ordered list of most similar words.  Here’s a closeup of just the top-ranked (i.e. furthest left on the x-axis) according to RANKA only.  It does pretty much what we had hoped for:
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/04/rank100.png)
+![](images/2013/04/rank100.png)
 
 So it seems on a first pass as though rank is working out of the box, while similarity needs work.  What if we use rank as a filter on similarity?  Here is the distribution of similarity scores among pairs whose combined RANKA + RANKB is less than 100.  Not only are these pairs high ranking, but they’re also relatively symmetrical, given that the two ranks can differ by no more than 99 in each case.  Here, the huge spike at SIM=0 is gone; the spike at 1 is preserved, and the rest form a nice curve around the middle of the similarity spectrum.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/04/sim+rank.png)
+![](images/2013/04/sim+rank.png)
 
 Clearly more work to be done here, but this seems to be an exciting start!

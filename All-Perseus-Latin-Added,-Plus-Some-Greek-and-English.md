@@ -23,7 +23,7 @@ In fact, the project was able to dramatically increase the size of the corpus in
  Number of words in the Tesserae corpus circa June, 2013:	8,198,402
 ***
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/06/Screen-Shot-2013-06-18-at-2.17.54-PM.png)
+![](images/2013/06/Screen-Shot-2013-06-18-at-2.17.54-PM.png)
 
 That’s an increase of 1,031%. It was made possible by the initial work of Chris Forstall, who developed a universal XML-parsing tool for use on the Perseus corpus, and the sustained efforts of our [force of volunteers](http://tesserae.caset.buffalo.edu/blog/people/).
 

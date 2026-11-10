@@ -5,6 +5,6 @@ Chris and I returned last Sunday from the Lucan – Claudian conference held out
 Our presentations on Tesserae were something of a novelty for this group, but the idea of using computing to trace intertextuality seemed to go over well. One distinguished Italian scholar of Lucan encouraged us with the exhortation _vivant Tesserae_! and an American scholar generously asked how he and others could help. We also had a productive meeting with our hosts Damien Nelis, Valery Berlincourt, and Lavinia Galli – Milic about further collaboration. They were terrifically gracious to everyone. We’re hope to see them again before long and continue our discussions.
 
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2012/11/IMG_0809-001.jpg)
+![](images/2012/11/IMG_0809-001.jpg)
 
 Chris, Damien Nelis, Neil, Valery Berlincourt, and Yannick Zannetti in front at the Fondation Hardt

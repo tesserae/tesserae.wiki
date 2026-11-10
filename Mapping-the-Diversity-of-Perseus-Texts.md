@@ -43,7 +43,7 @@ In this first experiment I didn’t even bother considering how many instances o
 
 Here we see the texts represented by the first two principal components of those feature vectors. The points have also been colored according to an independent, k-means classification of the original vectors into 8 classes.
 
-![](http://tesserae.caset.buffalo.edu/blog/wp-content/uploads/2013/03/overview-1024x1024.png)
+![](images/2013/03/overview-1024x1024.png)
 
 For me, three things jump out immediately: first, that drama is set apart from all the other texts; second, that Cicero manages to cover almost the entire feature space; third, that the remaining genres do cluster, but overall tend to show a gradient of characteristics.
 
